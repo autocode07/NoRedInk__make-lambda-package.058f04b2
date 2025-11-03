@@ -1,0 +1,30 @@
+# make_lambda_package
+
+Bundle up Python deployment packages for AWS Lambda, including
+source code, configs, and dependencies with extension modules.
+
+
+# Installation
+
+With [pipsi](https://github.com/mitsuhiko/pipsi#readme):
+
+    $ pipsi install make-lambda-package
+
+
+Or pip:
+
+    $ pip install make-lambda-package
+
+
+Packaging dependencies with the `--requirements-file` option requires
+[the `docker` command](https://www.docker.com/) to be in your `$PATH`.
+Dependencies will be built in a [lambci/lambda:build-python2.7](https://github.com/lambci/docker-lambda)
+container.
+
+
+# Usage
+
+To use it:
+
+    $ make-lambda-package --help
+{indented_help_text}
